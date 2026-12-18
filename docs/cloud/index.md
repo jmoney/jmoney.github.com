@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Cloud
 
 ## AWS
@@ -6,7 +11,7 @@
 
 {% for name, project in list_projects('jmoney', ['github-site', 'aws']).items() %}
 
--   [{{ name.replace('-', ' ').title() }}]({{ project.url }})
+-   [{{ name }}]({{ project.url }})
 
     {{ project.description or '' }}
 
@@ -20,7 +25,7 @@
 
 {% for name, project in list_projects('jmoney', ['github-site', 'fastly']).items() %}
 
--   [{{ name.replace('-', ' ').title() }}]({{ project.url }})
+-   [{{ name }}]({{ project.url }})
 
     {{ project.description or '' }}
 
@@ -34,7 +39,7 @@
 
 {% for name, project in list_projects('jmoney', ['github-site', 'snowflake']).items() %}
 
--   [{{ name.replace('-', ' ').title() }}]({{ project.url }})
+-   [{{ name }}]({{ project.url }})
 
     {{ project.description or '' }}
 
