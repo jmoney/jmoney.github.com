@@ -1,8 +1,8 @@
 # About Me
 
-My name is Jonathan Monette. I am currently employed as a Principal Software Engineer at Data.World!
+My name is Jonathan Monette. I am currently employed as a Principal Software Engineer at ServiceNow.
 
-I have a passion for software development and have been working in the industry for over 10 years. I have experience in a variety of languages and technologies, but my primary focus is on networks and machine learning.
+I have a passion for software development and have been working in the industry for over {{ now().year - 2011 }} years. I have experience in a variety of languages and technologies, but my primary focus is platform engineering in hyperscalers.
 
 ## Patents
 
